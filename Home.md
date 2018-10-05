@@ -1,1 +1,1 @@
-Welcome to the GDPR wiki!
+[Documentation [FR]](https://github.com/PH2M/GDPR/wiki/Documentation)
