@@ -1,3 +1,8 @@
+#### JS Mergin issue 
+If you merge JS file, tarteaucitron doesn't work correctly, you can fix this issue thanks to 
+`tarteaucitronForceCDN`
+var inside tarteaucitron.js file,you just need to set this var to the correct path, see [issue #28](https://github.com/PH2M/GDPR/issues/28) for more info
+
 #### ADD Custom process before / after customer download or remove data
 - Download event:
 ```
